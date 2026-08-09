@@ -35,6 +35,7 @@ public static class TaskMapper
             Description = request.Description ?? string.Empty,
             TaskPriority = request.TaskPriority,
             CreatedAt = DateTime.UtcNow,
+            DueDate = request.DueDate,
             AssignedUserId = request.AssignedUserId,
             TaskStatus = Enums.TaskStatus.Todo,
         };
