@@ -57,8 +57,12 @@ Controller → Service → Repository → DbContext → Database
 
 ## Preview
 > *Una breve panoramica delle schermate principali dell'applicazione.*
+> Home page*
 <img width="1095" height="647" alt="home" src="https://github.com/user-attachments/assets/0316b907-5ee4-48b8-b1fb-0d2cfa07ac0c" />
+> Dashboard Page*
 <img width="1099" height="641" alt="dashboard" src="https://github.com/user-attachments/assets/7bd2457f-e8a3-411c-93aa-a593e1e76ebc" />
+> *Progetto Page*
+<img width="1094" height="653" alt="progetto-task" src="https://github.com/user-attachments/assets/3b9a3d18-506c-4d38-9e91-0573d37cb8c0" />
 
 ---
 
