@@ -75,7 +75,7 @@ Una volta avviata:
 ---
 
 ## Preview
-> *Una breve panoramica delle schermate principali dell'applicazione.*
+Una breve panoramica delle schermate principali dell'applicazione.
 
 ### Home page
 <img width="1095" height="647" alt="home" src="https://github.com/user-attachments/assets/0316b907-5ee4-48b8-b1fb-0d2cfa07ac0c" />
