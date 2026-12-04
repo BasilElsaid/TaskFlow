@@ -85,5 +85,3 @@ Una breve panoramica delle schermate principali dell'applicazione.
 
 ### Progetto Page
 <img width="1094" height="653" alt="progetto-task" src="https://github.com/user-attachments/assets/3b9a3d18-506c-4d38-9e91-0573d37cb8c0" />
-
----
