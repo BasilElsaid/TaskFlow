@@ -55,6 +55,13 @@ Controller → Service → Repository → DbContext → Database
 
 ---
 
+## Preview
+> *Una breve panoramica delle schermate principali dell'applicazione.*
+<img width="1095" height="647" alt="home" src="https://github.com/user-attachments/assets/0316b907-5ee4-48b8-b1fb-0d2cfa07ac0c" />
+<img width="1099" height="641" alt="dashboard" src="https://github.com/user-attachments/assets/7bd2457f-e8a3-411c-93aa-a593e1e76ebc" />
+
+---
+
 ## Docker
 
 L'applicazione può essere avviata con Docker Compose, includendo frontend Angular, API .NET e SQL Server.
